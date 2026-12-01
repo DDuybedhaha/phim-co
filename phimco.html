@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyCraft Pro | Bàn Phím Cơ Custom Không Dây</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full z-40 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2 font-extrabold text-xl">
+                <i data-lucide="keyboard" class="w-6 h-6 text-indigo-500"></i>
+                <span>KeyCraft<span class="text-indigo-500">Pro</span></span>
+            </div>
+            <nav class="hidden md:flex gap-6 text-sm text-slate-300">
+                <a href="#tinh-nang" class="hover:text-white">Tính năng</a>
+                <a href="#cau-hinh" class="hover:text-white">Chọn cấu hình</a>
+                <a href="#danh-gia" class="hover:text-white">Đánh giá</a>
+            </nav>
+            <a href="#cau-hinh" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-sm font-semibold transition">Đặt Mua Ngay</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="pt-28 pb-16 px-4 max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
+        <div class="space-y-6">
+            <span class="inline-block px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-xs font-semibold">
+                PHIÊN BẢN GIỚI HẠN 2026 • GIẢM 25%
+            </span>
+            <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+                Gõ Phím Êm Ái, <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">Chuẩn Âm Thanh Custom</span>
+            </h1>
+            <p class="text-slate-400 text-base sm:text-lg leading-relaxed">
+                KeyCraft K75 Pro trang bị khung nhôm CNC nguyên khối, cấu trúc Gasket Mount 5 lớp tiêu âm, kết nối 3 chế độ (Bluetooth 5.3 / 2.4GHz / Type-C) cùng pin 4000mAh dùng liên tục 30 ngày.
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a href="#cau-hinh" class="px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 font-semibold shadow-lg shadow-indigo-600/30 transition">Tùy Chỉnh & Đặt Hàng</a>
+                <a href="#tinh-nang" class="px-6 py-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-700 font-semibold transition">Xem Thông Số</a>
+            </div>
+        </div>
+
+        <!-- Minh họa Bàn phím bằng CSS -->
+        <div class="rounded-3xl bg-gradient-to-br from-slate-900 to-slate-800 border border-slate-700/80 p-6 shadow-2xl">
+            <div class="flex justify-between items-center mb-4">
+                <span class="text-xs font-mono text-slate-400">MODEL: K75-ALUMINUM</span>
+                <span id="preview-badge" class="px-2.5 py-1 rounded-md bg-indigo-500/20 text-indigo-300 text-xs font-semibold">Màu: Đen Carbon</span>
+            </div>
+            <div id="keyboard-visual" class="p-4 rounded-2xl bg-slate-950 border border-slate-800 space-y-2 transition-all">
+                <div class="grid grid-cols-12 gap-1.5 text-[10px] font-mono text-center">
+                    <div class="col-span-1 py-2.5 rounded bg-indigo-600 text-white font-bold">ESC</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F1</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F2</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F3</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F4</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F5</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F6</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F7</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F8</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F9</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">F10</div>
+                    <div class="col-span-1 py-2.5 rounded bg-cyan-600 text-white font-bold">DEL</div>
+                </div>
+                <div class="grid grid-cols-12 gap-1.5 text-[10px] font-mono text-center">
+                    <div class="col-span-2 py-2.5 rounded bg-slate-800">TAB</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">Q</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">W</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">E</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">R</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">T</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">Y</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">U</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">I</div>
+                    <div class="col-span-2 py-2.5 rounded bg-slate-800">BACK</div>
+                </div>
+                <div class="grid grid-cols-12 gap-1.5 text-[10px] font-mono text-center">
+                    <div class="col-span-2 py-2.5 rounded bg-slate-800">SHIFT</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">A</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">S</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">D</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">F</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">G</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">H</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-900 border border-slate-800">J</div>
+                    <div class="col-span-3 py-2.5 rounded bg-indigo-600 text-white font-bold">ENTER</div>
+                </div>
+                <div class="grid grid-cols-12 gap-1.5 text-[10px] font-mono text-center">
+                    <div class="col-span-2 py-2.5 rounded bg-slate-800">CTRL</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">WIN</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">ALT</div>
+                    <div class="col-span-5 py-2.5 rounded bg-gradient-to-r from-indigo-600 to-cyan-500 text-white font-bold">SPACEBAR RGB</div>
+                    <div class="col-span-1 py-2.5 rounded bg-slate-800">FN</div>
+                    <div class="col-span-2 py-2.5 rounded bg-slate-800">ARROWS</div>
+                </div>
+            </div>
+            <div class="mt-4 flex justify-between text-xs text-slate-400">
+                <span>Hotswap 5-pin toàn bộ phím</span>
+                <span>Keycap PBT Double-shot</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tính năng nổi bật -->
+    <section id="tinh-nang" class="py-14 px-4 max-w-6xl mx-auto border-t border-slate-900">
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+                <i data-lucide="layers" class="w-8 h-8 text-indigo-400 mb-3"></i>
+                <h3 class="font-bold text-lg mb-1">Gasket Mount 5 Lớp</h3>
+                <p class="text-sm text-slate-400">Lót sẵn foam Poron, IXPE và Silicon đáy giúp triệt tiêu tạp âm, tạo tiếng gõ trầm ấm.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+                <i data-lucide="wifi" class="w-8 h-8 text-cyan-400 mb-3"></i>
+                <h3 class="font-bold text-lg mb-1">3 Chế Độ Kết Nối</h3>
+                <p class="text-sm text-slate-400">Chuyển đổi nhanh giữa PC, Laptop, MacBook và iPad chỉ bằng một nút gạt vật lý.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+                <i data-lucide="battery-charging" class="w-8 h-8 text-emerald-400 mb-3"></i>
+                <h3 class="font-bold text-lg mb-1">Pin 4000mAh Bền Bỉ</h3>
+                <p class="text-sm text-slate-400">Sạc đầy trong 3 giờ, sử dụng liên tục tới 1 tháng khi tắt LED hoặc 1 tuần bật LED RGB.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bộ chọn phiên bản & Form đặt hàng -->
+    <section id="cau-hinh" class="py-16 px-4 max-w-4xl mx-auto">
+        <div class="rounded-3xl bg-slate-900 border border-slate-800 p-6 sm:p-10 shadow-xl">
+            <h2 class="text-2xl sm:text-3xl font-bold text-center mb-8">Tùy Chọn Phiên Bản & Đặt Hàng</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">1. Chọn màu sắc khung phím:</label>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button type="button" onclick="selectColor('Đen Carbon', 'bg-slate-950', this)" class="color-btn active p-3 rounded-xl border-2 border-indigo-500 bg-slate-800 text-sm font-medium">Đen Carbon</button>
+                            <button type="button" onclick="selectColor('Trắng Bạc', 'bg-slate-800', this)" class="color-btn p-3 rounded-xl border border-slate-700 bg-slate-950 text-sm font-medium">Trắng Bạc</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">2. Chọn loại Switch:</label>
+                        <div class="space-y-2">
+                            <button type="button" onclick="selectSwitch('Linear Red (Êm, nhẹ)', 1290000, this)" class="sw-btn active w-full p-3 rounded-xl border-2 border-indigo-500 bg-slate-800 text-left text-sm flex justify-between">
+                                <span>Linear Red (Êm, nhẹ)</span>
+                                <span class="font-bold text-indigo-400">1.290.000đ</span>
+                            </button>
+                            <button type="button" onclick="selectSwitch('Tactile Brown (Có khấc nhẹ)', 1350000, this)" class="sw-btn w-full p-3 rounded-xl border border-slate-700 bg-slate-950 text-left text-sm flex justify-between">
+                                <span>Tactile Brown (Có khấc nhẹ)</span>
+                                <span class="font-bold text-indigo-400">1.350.000đ</span>
+                            </button>
+                            <button type="button" onclick="selectSwitch('Silent Peach (Siêu tĩnh lặng)', 1450000, this)" class="sw-btn w-full p-3 rounded-xl border border-slate-700 bg-slate-950 text-left text-sm flex justify-between">
+                                <span>Silent Peach (Siêu tĩnh lặng)</span>
+                                <span class="font-bold text-indigo-400">1.450.000đ</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Tổng thanh toán:</span>
+                        <span id="total-price" class="text-2xl font-extrabold text-emerald-400">1.290.000đ</span>
+                    </div>
+                </div>
+
+                <!-- Form đặt hàng -->
+                <form onsubmit="submitOrder(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs uppercase text-slate-400 mb-1">Họ và tên người nhận</label>
+                        <input type="text" id="cus-name" required placeholder="Nguyễn Văn A" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 focus:border-indigo-500 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-slate-400 mb-1">Số điện thoại / Zalo</label>
+                        <input type="tel" id="cus-phone" required placeholder="09xx xxx xxx" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 focus:border-indigo-500 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase text-slate-400 mb-1">Địa chỉ giao hàng</label>
+                        <textarea id="cus-addr" rows="2" required placeholder="Số nhà, tên đường, quận/huyện, tỉnh/thành..." class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 focus:border-indigo-500 outline-none text-sm"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 font-bold text-sm shadow-lg shadow-indigo-600/25 transition">
+                        Xác Nhận Đặt Hàng (Freeship)
+                    </button>
+                    <div id="order-msg" class="hidden p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Đánh giá khách hàng -->
+    <section id="danh-gia" class="py-12 px-4 max-w-6xl mx-auto border-t border-slate-900">
+        <h2 class="text-xl font-bold text-center mb-8">Khách Hàng Đã Trải Nghiệm</h2>
+        <div class="grid md:grid-cols-3 gap-5 text-sm">
+            <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+                <div class="text-amber-400 mb-2">★★★★★</div>
+                <p class="text-slate-300 mb-3">"Phím gõ cực êm, tiếng trầm đúng chuẩn custom mà không cần mod lại. Đóng gói chắc chắn."</p>
+                <div class="text-xs text-slate-500 font-semibold">— Hoàng Nam (Lập trình viên)</div>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+                <div class="text-amber-400 mb-2">★★★★★</div>
+                <p class="text-slate-300 mb-3">"Khung nhôm nặng đầm tay, kết nối Bluetooth với MacBook rất nhạy, pin trâu dùng mãi chưa hết."</p>
+                <div class="text-xs text-slate-500 font-semibold">— Minh Thư (Designer)</div>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+                <div class="text-amber-400 mb-2">★★★★★</div>
+                <p class="text-slate-300 mb-3">"Giao hàng nhanh trong 2 ngày, shop tư vấn switch nhiệt tình. Rất đáng tiền trong tầm giá."</p>
+                <div class="text-xs text-slate-500 font-semibold">— Quốc Bảo (Sinh viên IT)</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+        let selectedColor = 'Đen Carbon';
+        let selectedSwitch = 'Linear Red (Êm, nhẹ)';
+        let currentPrice = 1290000;
+
+        function selectColor(name, bgClass, btn) {
+            selectedColor = name;
+            document.getElementById('preview-badge').textContent = 'Màu: ' + name;
+            const visual = document.getElementById('keyboard-visual');
+            visual.classList.remove('bg-slate-950', 'bg-slate-800');
+            visual.classList.add(bgClass);
+
+            document.querySelectorAll('.color-btn').forEach(b => {
+                b.classList.remove('border-2', 'border-indigo-500', 'bg-slate-800');
+                b.classList.add('border', 'border-slate-700', 'bg-slate-950');
+            });
+            btn.classList.add('border-2', 'border-indigo-500', 'bg-slate-800');
+            btn.classList.remove('border', 'border-slate-700', 'bg-slate-950');
+        }
+
+        function selectSwitch(name, price, btn) {
+            selectedSwitch = name;
+            currentPrice = price;
+            document.getElementById('total-price').textContent = price.toLocaleString('vi-VN') + 'đ';
+
+            document.querySelectorAll('.sw-btn').forEach(b => {
+                b.classList.remove('border-2', 'border-indigo-500', 'bg-slate-800');
+                b.classList.add('border', 'border-slate-700', 'bg-slate-950');
+            });
+            btn.classList.add('border-2', 'border-indigo-500', 'bg-slate-800');
+            btn.classList.remove('border', 'border-slate-700', 'bg-slate-950');
+        }
+
+        function submitOrder(e) {
+            e.preventDefault();
+            const name = document.getElementById('cus-name').value;
+            const msg = document.getElementById('order-msg');
+            msg.textContent = `Cảm ơn ${name}! Đơn hàng KeyCraft K75 (${selectedColor} - ${selectedSwitch}) trị giá ${currentPrice.toLocaleString('vi-VN')}đ đã được ghi nhận.`;
+            msg.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
